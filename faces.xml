@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE facerecognition SYSTEM "faces.dtd">
+<?xml-stylesheet type="text/xsl" href="faces.xsl"?>
+<facerecognition>
+  <record>
+    <id>001</id>
+    <name>Amit Sharma</name>
+    <confidence>97.5</confidence>
+    <status>Identified</status>
+    <timestamp>2024-03-15 10:32:01</timestamp>
+  </record>
+  <record>
+    <id>002</id>
+    <name>Priya Mehta</name>
+    <confidence>89.2</confidence>
+    <status>Identified</status>
+    <timestamp>2024-03-15 10:33:45</timestamp>
+  </record>
+  <record>
+    <id>003</id>
+    <name>Unknown</name>
+    <confidence>42.1</confidence>
+    <status>Unidentified</status>
+    <timestamp>2024-03-15 10:35:22</timestamp>
+  </record>
+  <record>
+    <id>004</id>
+    <name>Rahul Verma</name>
+    <confidence>95.8</confidence>
+    <status>Identified</status>
+    <timestamp>2024-03-15 10:37:10</timestamp>
+  </record>
+</facerecognition>

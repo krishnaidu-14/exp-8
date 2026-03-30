@@ -1,0 +1,7 @@
+<!ELEMENT facerecognition (record+)>
+<!ELEMENT record (id, name, confidence, status, timestamp)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT confidence (#PCDATA)>
+<!ELEMENT status (#PCDATA)>
+<!ELEMENT timestamp (#PCDATA)>
